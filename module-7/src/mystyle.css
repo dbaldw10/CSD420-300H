@@ -1,0 +1,21 @@
+/* Dallas Baldwin - CSD 420 Module 7 */
+.root {
+    -fx-background-color: white;
+}
+.plaincircle {
+    -fx-fill: white;
+    -fx-stroke: black;
+}
+#redcircle {
+    -fx-fill: red;
+    -fx-stroke: red;
+}
+#greencircle {
+    -fx-fill: green;
+    -fx-stroke: green;
+}
+.frame {
+    -fx-fill: transparent;
+    -fx-stroke: black;
+    -fx-stroke-width: 5;
+}

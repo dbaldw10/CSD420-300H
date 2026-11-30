@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run circles",
+      "request": "launch",
+      "mainClass": "Exercise31_01",
+      "vmArgs": "--module-path \"${workspaceFolder}/lib\" --add-modules javafx.controls"
+    },
+    {
+      "type": "java",
+      "name": "Run tests",
+      "request": "launch",
+      "mainClass": "Exercise31_01Test",
+      "vmArgs": "--module-path \"${workspaceFolder}/lib\" --add-modules javafx.controls"
+    }
+  ]
+}

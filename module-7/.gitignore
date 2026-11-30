@@ -1,0 +1,3 @@
+bin/
+lib/*
+!lib/PUT_JAVAFX_FILES_HERE.txt
