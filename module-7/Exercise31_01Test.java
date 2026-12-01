@@ -1,4 +1,3 @@
-/* Dallas Baldwin - CSD 420 Module 7: verifies external CSS and circle layout. */
 import javafx.application.Platform;
 import javafx.scene.Scene;
 import javafx.scene.layout.Pane;
@@ -37,7 +36,6 @@ public class Exercise31_01Test {
         assertTrue(ready.await(10, TimeUnit.SECONDS));
     }
 
-    /** Checks the actual CSS-computed colors, not just the CSS names. */
     static void testCircleStyles() throws Exception {
         FutureTask<Void> task = new FutureTask<>(() -> {
             Scene scene = Exercise31_01.createScene();
